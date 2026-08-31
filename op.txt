@@ -1,1 +1,1 @@
-
+Vibe coding is a software development workflow where you build applications entirely using natural language prompts instead of writing code line-by-line.Coined by AI researcher Andrej Karpathy in early 2025, this approach shifts your role from a manual coder to a director or manager. You describe the goal, interface, or "vibe" of an app, and an AI assistant generates, refines, and debugs the software behind the scenes.
